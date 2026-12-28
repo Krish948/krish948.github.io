@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://krish948.github.io/sitemap.xml
